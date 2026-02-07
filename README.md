@@ -1,23 +1,18 @@
-# 📊 KPI Performance Analysis
+KPI Performance Analysis
 
-## 📌 Project Overview
+ Project Overview
 This project analyzes key business KPIs to evaluate system performance and user behavior over a quarter.
 
 The goal is to identify downtime patterns, user engagement trends, and retention performance to support better business decisions.
 
----
-
-## 🎯 Objectives
+ Objectives
 - Measure service unavailability rate  
 - Analyze user utilization trends  
 - Evaluate customer retention patterns  
 - Provide business recommendations based on data  
 
----
-
-## 📂 Dataset
+ Dataset
 The dataset contains simulated quarterly KPI data including:
-
 - Date  
 - Downtime minutes  
 - Total minutes  
@@ -25,49 +20,37 @@ The dataset contains simulated quarterly KPI data including:
 - Total users  
 - Returning users  
 
----
-
-## 🛠 Tools & Technologies
+Tools & Technologies
 - Python  
 - Pandas  
 - Matplotlib  
 - Jupyter Notebook  
 
----
-
-## 📈 Analysis Performed
+ Analysis Performed
 ✔ Data loading and inspection  
 ✔ KPI calculations  
 ✔ Time-series visualization  
 ✔ Trend and pattern analysis  
 ✔ Business insight generation  
 
----
-
-## 🔍 Key Insights
+Key Insights
 - Service downtime spikes negatively impact user activity  
 - Utilization fluctuates after system outages  
 - Retention tends to decline after poor service days  
 
----
-
-## 💡 Recommendations
+ Recommendations
 - Reduce system downtime  
 - Monitor performance on spike days  
 - Improve user experience to boost retention  
 - Communicate maintenance schedules to users  
 
----
-
-## 🚀 Skills Demonstrated
+ Skills Demonstrated
 - Data Cleaning  
 - KPI Calculation  
 - Data Visualization  
 - Business Analysis  
 - Insight Reporting  
 
----
-
-## 👩‍💻 Author
-**Valentine Amoso**  
+   Prepared by:
+  Valentine Amoso  
 Data Analyst | BI Learner  
